@@ -11,4 +11,4 @@ let soma = numero + numero2
 console.log(`A soma dos números é igual a: ${soma}`);
 
 let mult = numero * numero2
-alert(`O produto dos números é igual a: ${mult}`);
+alert(`O produto dos números é igual a: ${mult}`); 
